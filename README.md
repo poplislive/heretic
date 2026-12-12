@@ -298,6 +298,37 @@ If you use Heretic for your research, please cite it using the following BibTeX 
 ```
 
 
+## Project structure
+
+<!-- readme-monitor:start:project-structure hash=ef798957b0a5 -->
+Top-level layout of the default branch:
+
+```text
+.github/
+docs/
+src/
+tests/
+config.classifier.toml
+config.default.toml
+config.emotions.toml
+config.nohumor.toml
+config.noslop.toml
+config.nosyco.toml
+config.piqa.toml
+config.terse.toml
+LICENSE
+pyproject.toml
+README.md
+uv.lock
+```
+<!-- readme-monitor:end:project-structure -->
+
+## Recent changes
+
+<!-- readme-monitor:start:recent-changes hash=dcdfef1f6c69 -->
+No releases have been published yet. See the [commit history](https://github.com/poplislive/heretic/commits/master) for changes.
+<!-- readme-monitor:end:recent-changes -->
+
 ## License
 
 Copyright &copy; 2025-2026  Philipp Emanuel Weidmann (<pew@worldwidemann.com>) + contributors
